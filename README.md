@@ -13,7 +13,8 @@ An autonomous drone delivery network simulation designed to manage drone deploym
 
 Phase 1: Environment Setup and Foundation (In Progress)
 
-- Ubuntu 24.04 LTS installed and configured.- Window and Ubuntu dual-boot successfully.
+- Ubuntu 24.04 LTS installed and configured
+- Window and Ubuntu dual boot successfully.
 - Git and Github configured on Ubuntu.
 
 
