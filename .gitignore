@@ -1,0 +1,28 @@
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+
+# VS Code local settings
+.vscode/
+
+# ROS 2 generated directories
+build/
+install/
+log/
+
+# Simulation and flight logs
+*.ulg
+*.log
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
